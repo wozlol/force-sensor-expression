@@ -15,3 +15,7 @@ SparkFun Pro Micro or Arduino Leonardo.
 ## Write-Up
 
 Photos, video and the full story are on [woz.lol](https://woz.lol/force-sensor-for-pressure-expression/).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
